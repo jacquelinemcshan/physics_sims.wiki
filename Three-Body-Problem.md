@@ -7,9 +7,9 @@ Since we are going to end up with nine equations of motion, we are going to stic
 r_{ij}= \sqrt{x_{ij}^2+y_{ij}^2+z_{ij}^2} \text{,}
 \end{equation}
 ```
-where $x_{ij}=x_i-x_j$, $y_{ij}=y_i-y_j$, and $z_{ij}=z_i-z_j$.
+where $`x_{ij}=x_i-x_j`$, $y_{ij}=y_i-y_j$, and $z_{ij}=z_i-z_j$.
 
-Since the position of each mass is a function of time, that means that the velocity components are simply take the form $\dot{q}_{ij}=\dot{q}_i-\dot{q}_j$ for $\dot{x}_{ij}$, $\dot{y}_{ij}$, and $\dot{z}_{ij}$.
+Since the position of each mass is a function of time, that means that the velocity components are simply take the form $`\dot{q}_{ij}=\dot{q}_i-\dot{q}_j`$ for $`\dot{x}_{ij}`$, $`\dot{y}_{ij}`$, and $`\dot{z}_{ij}`$.
 
 Now, let us set up the Lagrangian. The potential energy of this system is the gravitational energy given by 
 ```math 
