@@ -14,7 +14,7 @@ Since the position of each mass is a function of time, that means that the veloc
 Now, let us set up the Lagrangian. The potential energy of this system is the gravitational energy given by 
 ```math 
 \begin{equation}
-U= \sum_{i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}
+U= -\sum_{i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}
 \end{equation}
 ```
 such that $i \neq j$. 
