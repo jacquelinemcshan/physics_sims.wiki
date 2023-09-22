@@ -52,7 +52,7 @@ We see that
 \begin{split}
 \frac{\partial}{\partial x_i}L &= \frac{\partial}{\partial x_i}
 \left(\frac{1}{2}m_i \dot{r}_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
-& = -\frac{\partial}{\partial x_i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}\\
+& = \frac{\partial}{\partial x_i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}\\
 &=Gm_i\sum_j m_j\frac{x_i-x_j}{r^3_{ij}}\\
 &=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}}
 \end{split}
