@@ -1,7 +1,6 @@
 ## The Physics
 
-
-![Diagram of Triple Pendulum ](https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/pendulum%20diagram.png)
-
-
+<picture>
+<img src="https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/pendulum%20diagram.png" alt="Diagram of Triple Pendulum" width="200"/>
+</picture>
 ## The Code
