@@ -1,6 +1,12 @@
 ## The Physics
 Consider three point masses, where the only force acting on these three masses is the gravitational force, and we are not going to take into account collisions (that is a project for a later date).Our goal is to describe the equations of motion for each mass. 
 
+<p align="center">
+<img align="middle" src="https://github.com/jacquelinemcshan/physics_sims/blob/main/3%20Body%20Gravity/3_body_diagram.png"
+ alt="Diagram of Triple Pendulum" width="350"/></center>
+</p>
+
+
 Since we are going to end up with nine equations of motion, we are going to stick to generalized formulas in Cartesian coordinates. Let the distance between two arbitrary masses, $m_i$ and $m_j$, be described by 
 ```math
 \begin{equation}
