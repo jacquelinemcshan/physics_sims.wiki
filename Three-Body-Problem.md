@@ -77,4 +77,15 @@ Then we take the time derivative of our result above which gives
 ```math
 \frac{d}{dt}\frac{\partial}{\partial \dot{x}_i}L = \frac{d}{dt} m_i \dot{x}_i= m_i \ddot{x}_i \text{.}
 ```
+
+Throwing our results into the second form of the Euler Equation, we get
+
+```math
+\begin{split}
+Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - m_i \ddot{x}_i &=0 \\
+G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \text{where } i \neq k
+\end{split}
+```
+
+
 # The Code
