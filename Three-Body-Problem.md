@@ -68,6 +68,8 @@ We then take the partial derivative of L with respect to $`\dot{x}_i`$
 \begin{split}
 \frac{\partial}{\partial \dot{x}_i}L &=\frac{\partial}{\partial \dot{x}_i}
 \left(\frac{1}{2}m_i \dot{r}^2_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
+&=\frac{\partial}{\partial \dot{x}_i}\left(\frac{1}{2}m_i \dot{r}^2_i\right)\\
+&=\frac{m_i){2}\frac{\partial}{\partial \dot{x}_i}\dot{x}^2_i= \frac{m_i){2}\left(2 \dot{x}\right)
 \end{split}
 ```
 # The Code
