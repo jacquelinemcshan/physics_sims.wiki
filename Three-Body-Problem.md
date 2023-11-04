@@ -87,10 +87,10 @@ G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \quad \text{where } i \neq 
 \end{split}
 ```
 
-Following the same procedure for y and z-componets, we should get 
+Following the same procedure for y and z-componets, we get 
 
 ```math
 G\sum_j \frac{m_j y_{ij}}{r^3_{ij}} - \ddot{y}_i =0 \quad and \quad G\sum_j \frac{m_j z_{ij}}{r^3_{ij}} - \ddot{z}_i =0 \text{,}
 ```
-
+where $` i \neq k`$. 
 # The Code
