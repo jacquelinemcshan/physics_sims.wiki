@@ -60,10 +60,10 @@ We see that
 \left(\frac{1}{2}m_i \dot{r}^2_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
 & = \frac{\partial}{\partial x_i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}\\
 &=Gm_i\sum_j m_j\frac{x_i-x_j}{r^3_{ij}}\\
-&=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} \text{,}
+&=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} \text{.}
 \end{split}
 ```
-and
+We then take the partial derivative of L with respect to $`\dot{x}_i`$
 ```math
 \begin{split}
 \frac{\partial}{\partial \dot{x}_i}L &=\frac{\partial}{\partial \dot{x}_i}
