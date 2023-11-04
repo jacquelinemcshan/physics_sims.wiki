@@ -93,4 +93,65 @@ Following the same procedure for y and z-components, we get
 G\sum_j \frac{m_j y_{ij}}{r^3_{ij}} - \ddot{y}_i =0 \quad and \quad G\sum_j \frac{m_j z_{ij}}{r^3_{ij}} - \ddot{z}_i =0 \text{,}
 ```
 where $` i \neq k`$. 
+
 # The Code
+
+```
+import numpy as np
+from numpy.linalg import inv
+from scipy.integrate import solve_ivp
+```
+
+```
+def 3_body_ODE(t, y):
+             xa, rhoxa,ya, rhoya, za, rhoza, xb, rhoxb,yb, rhoyb, zb, rhozb, xc, rhoxc, yc, rhoyc, zc, rhozc =y
+             
+             rab=np.sqrt((xa-xb)**2+(ya-yb)**2+(za-zb)**2)
+             rac= np.sqrt((xa-xc)**2+(ya-yc)**2+(za-zc)**2)
+            
+             rba=np.sqrt((xb-xa)**2+(yb-ya)**2+(zb-za)**2)
+             rbc=np.sqrt((xb-xc)**2+(yb-yc)**2+(zb-zc)**2)
+             
+             rca=np.sqrt((xc-xa)**2+(yc-ya)**2+(zc-za)**2)
+             rcb=np.sqrt((xc-xb)**2+(yc-yb)**2+(zc-zb)**2) 
+             
+             Mat=np.identity(9)
+             invMat=inv(Mat)  
+             
+             f1, f2 = [-G*((mb*(xa-xb)/rab**3)+(mc*(xa-xc)/rac**3))],[-G*((mb*(ya-yb)/rab**3)+(mc*(ya-yc)/rac**3))]
+             f3 = [-G*((mb*(za-zb)/rab**3)+(mc*(za-zc)/rac**3))]
+             
+             f4, f5 = [-G*((ma*(xb-xa)/rba**3)+(mc*(xb-xc)/rbc**3))],[-G*((mb*(yb-ya)/rba**3)+(mc*(yb-yc)/rbc**3))]
+             f6 = [-G*((mb*(zb-za)/rba**3)+(mc*(zb-zc)/rbc**3))]
+             
+             f7, f8 = [-G*((ma*(xc-xa)/rca**3)+(mb*(xc-xb)/rcb**3))],[-G*((ma*(yc-ya)/rca**3)+(mb*(yc-yb)/rcb**3))]
+             f9 = [-G*((ma*(zc-za)/rca**3)+(mb*(zc-zb)/rcb**3))]
+             
+             f=np.array([f1,f2,f3,f4,f5,f6,f7,f8,f9]) 
+             
+             invMatf=invMat.dot(f)
+             
+             dxa,dya,dza=rhoxa,rhoya,rhoza
+             drhoxa,drhoya,drhoza=invMatf[0], invMatf[1], invMatf[2] 
+             
+             dxb,dyb,dzb=rhoxb,rhoyb,rhozb 
+             drhoxb,drhoyb,drhozb=invMatf[3], invMatf[4], invMatf[5] 
+             
+             dxc,dyc,dzc=rhoxc,rhoyc,rhozc 
+             drhoxc,drhoyc,drhozc=invMatf[6], invMatf[7], invMatf[8]
+             
+             return (dxa, drhoxa, dya, drhoya, dza, drhoza,  dxb, drhoxb, dyb, drhoyb, dzb, drhozb, 
+            dxc, drhoxc, dyc, drhoyc, dzc, drhozc)
+```
+
+```
+ def grav_body_solver(*args):
+            y0=[xa_ini,v_xa_ini, ya_ini,v_ya_ini, za_ini, v_za_ini,xb_ini,v_xb_ini, yb_ini,v_yb_ini, zb_ini, v_zb_ini,
+                xc_ini,v_xc_ini, yc_ini,v_yc_ini, zc_ini, v_zc_ini]
+            tmax=5*10**5/2
+            dt=0.1
+            t = np.arange(0, tmax, dt)
+            
+            func=solve_ivp(3_body_ODE, [0,tmax], y0, method='DOP853', dense_output=False, t_eval=t)
+            return(func)
+```
