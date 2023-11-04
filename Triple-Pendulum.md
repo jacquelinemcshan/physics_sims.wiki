@@ -6,7 +6,7 @@
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-##Equations of Motion and Energy
+## Equations of Motion and Energy
 ### Mass 1 ($`m_1`$)
 
 ### Mass 2 ($`m_2`$)
