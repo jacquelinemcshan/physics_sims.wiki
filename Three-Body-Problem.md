@@ -47,7 +47,7 @@ To get the equations of motion, we are going to use the second form of the Euler
 \end{equation}
 ```
 
-We will walk through how to find equations of motion for the x componets of the masses' motion. It boils down to applying the chain rule a few times. We will fix one $i$ and such that 
+We will walk through how to find equations of motion for the x components of the motion of the masses. It boils down to applying the chain rule a few times. We will fix one $i$ and such that 
 ```math 
 L=\frac{1}{2}m_i \dot{r}_i^2+\sum_{j}\frac{Gm_i m_j}{r_{ij}} \text{.}
 
@@ -87,5 +87,10 @@ G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \quad \text{where } i \neq 
 \end{split}
 ```
 
+Following the same procedure for y and z-componets, we should get 
+
+```math
+G\sum_j \frac{m_j y_{ij}}{r^3_{ij}} - \ddot{y}_i &=0 \quad and \quad G\sum_j \frac{m_j z_{ij}}{r^3_{ij}} - \ddot{z}_i &=0 \text{,}
+```
 
 # The Code
