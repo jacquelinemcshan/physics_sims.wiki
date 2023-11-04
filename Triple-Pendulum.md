@@ -5,11 +5,11 @@
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-### Mass 1 ($M_1$)
+### Mass 1 ($`M_1`$)
 
-### Mass 2 ($M_2$)
+### Mass 2 ($`M_2`$)
 
-### Mass 3 ($M_3$)
+### Mass 3 ($`M_3`$)
 
 ## The Code
 
