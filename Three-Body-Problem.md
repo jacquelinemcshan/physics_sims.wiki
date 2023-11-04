@@ -8,7 +8,7 @@ Consider three point masses, where the only force acting on these three masses i
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-##  The Lagrangian
+## The Coordinate System, Velocity Components, and Equations of Energy
 Since we are going to end up with nine equations of motion, we are going to stick to generalized formulas in Cartesian coordinates. Let the distance between two arbitrary masses, $m_i$ and $m_j$, be described by 
 ```math
 \begin{equation}
@@ -19,6 +19,7 @@ where $`x_{ij}=x_i-x_j`$, $y_{ij}=y_i-y_j$, and $z_{ij}=z_i-z_j$.
 
 Since the position of each mass is a function of time, that means that the velocity components are simply take the form $`\dot{q}_{ij}=\dot{q}_i-\dot{q}_j`$ for $`\dot{x}_{ij}`$, $`\dot{y}_{ij}`$, and $`\dot{z}_{ij}`$.
 
+##  The Lagrangian
 Now, let us set up the Lagrangian. The potential energy of this system is the gravitational energy given by 
 ```math 
 \begin{equation}
