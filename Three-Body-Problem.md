@@ -1,4 +1,6 @@
 # The Physics
+
+## Setup
 Consider three point masses, where the only force acting on these three masses is the gravitational force, and we are not going to take into account collisions (that is a project for a later date). Our goal is to describe the equations of motion for each mass. 
 
 <p align="center">
@@ -6,7 +8,7 @@ Consider three point masses, where the only force acting on these three masses i
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-
+## Equations of Motion
 Since we are going to end up with nine equations of motion, we are going to stick to generalized formulas in Cartesian coordinates. Let the distance between two arbitrary masses, $m_i$ and $m_j$, be described by 
 ```math
 \begin{equation}
@@ -93,6 +95,8 @@ Following the same procedure for y and z-components, we get
 G\sum_j \frac{m_j y_{ij}}{r^3_{ij}} - \ddot{y}_i =0 \quad and \quad G\sum_j \frac{m_j z_{ij}}{r^3_{ij}} - \ddot{z}_i =0 \text{,}
 ```
 where $` i \neq k`$. 
+
+## ODE Setup
 
 # The Code
 
