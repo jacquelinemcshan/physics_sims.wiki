@@ -75,6 +75,6 @@ We also need to take the partial derivative of L with respect to $`\dot{x}_i`$
 Then we take the time derivative of our result above which gives
 
 ```math
-\frac{d}{dt}\frac{\partial}{\partial \dot{x}_i}L &= \frac{d}{dt} m_i \dot{x}_i= m_i \ddot{x}_i \text{.}
+\frac{d}{dt}\frac{\partial}{\partial \dot{x}_i}L = \frac{d}{dt} m_i \dot{x}_i= m_i \ddot{x}_i \text{.}
 ```
 # The Code
