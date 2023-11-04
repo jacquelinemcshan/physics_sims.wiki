@@ -1,5 +1,5 @@
 # The Physics
-Consider three point masses, where the only force acting on these three masses is the gravitational force, and we are not going to take into account collisions (that is a project for a later date).Our goal is to describe the equations of motion for each mass. 
+Consider three point masses, where the only force acting on these three masses is the gravitational force, and we are not going to take into account collisions (that is a project for a later date). Our goal is to describe the equations of motion for each mass. 
 
 <p align="center">
 <img align="middle" src="https://github.com/jacquelinemcshan/physics_sims/blob/main/3%20Body%20Gravity/3_body_diagram.png"
@@ -87,7 +87,7 @@ G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \quad \text{where } i \neq 
 \end{split}
 ```
 
-Following the same procedure for y and z-componets, we get 
+Following the same procedure for y and z-components, we get 
 
 ```math
 G\sum_j \frac{m_j y_{ij}}{r^3_{ij}} - \ddot{y}_i =0 \quad and \quad G\sum_j \frac{m_j z_{ij}}{r^3_{ij}} - \ddot{z}_i =0 \text{,}
