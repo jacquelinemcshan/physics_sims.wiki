@@ -18,7 +18,53 @@ Consider a pendulum with three point masses, where the strings holding the masse
 
 # The Code
 
+## Libraries
 
+```
+import numpy as np
+from numpy.linalg import inv
+from scipy.integrate import solve_ivp
+```
+
+## ODE
+
+```
+def der_eq(t, y):
+            theta1, omega1, theta2, omega2, theta3, omega3=y
+
+            c1, c2, c3 = np.cos(theta1-theta2), np.cos(theta2-theta3), np.cos(theta1-theta3)
+            s1, s2, s3 = np.sin(theta1-theta2), np.sin(theta2-theta3), np.sin(theta1-theta3)
+       
+            Mat=np.array([[M1*L1, M2*L2*c1, m3*L3*c3], [M2*L1*c1, M2*L2, m3*L3*c2], [m3*L1*c3, m3*L2*c2, m3*L3]])
+            invMat=inv(Mat)
+        
+            f=np.array([[-M1*g*np.sin(theta2)-M2*L2*(omega2**2)*s1-m3*L3*(omega3**2)*s3],
+               [-M2*g*np.sin(theta2)+M2*L1*(omega1**2)*s1-m3*L3*(omega3**2)*s2],
+               [m3*g*np.sin(theta3)+m3*L1*(omega1**2)*s3-m3*L3*(omega3**2)*s2]])
+        
+            invMatf=invMat.dot(f)
+        
+            dtheta1=omega1
+            domega1=invMatf[0]
+            dtheta2=omega2
+            domega2=invMatf[1]
+            dtheta3=omega3
+            domega3=invMatf[2]
+        
+            return dtheta1, domega1, dtheta2, domega2,  dtheta3, domega3
+```
+## Solver
+
+```
+def pendulum_solver(*args):
+            tmax= 10.5
+            dt=0.005
+            t = np.arange(0, tmax, dt)
+            y0=[ini1, 0,ini2, 0, ini3, 0]
+        
+            func=solve_ivp(der_eq, [0,tmax], y0, method='Radau', t_eval=t)
+            return func
+```
 
 
 
