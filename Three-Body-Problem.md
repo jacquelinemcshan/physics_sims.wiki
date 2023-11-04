@@ -64,4 +64,9 @@ We see that
 \end{split}
 ```
 and
+```math
+\begin{split}
+\frac{\partial}{\partial \dot{x}_i}L &=\frac{\partial}{\partial \dot{x}_i}
+\end{split}
+```
 # The Code
