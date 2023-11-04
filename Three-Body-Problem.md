@@ -8,7 +8,7 @@ Consider three point masses, where the only force acting on these three masses i
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-## The Coordinate System, Velocity Components, and Equations of Energy
+## The Coordinate System and Velocity Components
 Since we are going to end up with nine equations of motion, we are going to stick to generalized formulas in Cartesian coordinates. Let the distance between two arbitrary masses, $m_i$ and $m_j$, be described by 
 ```math
 \begin{equation}
