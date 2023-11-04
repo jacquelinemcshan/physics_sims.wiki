@@ -76,7 +76,7 @@ Then we take the time derivative of our result above which gives
 
 ```math
 \begin{split}
-\frac{d}{dt}\frac{\partial}{\partial \dot{q}_i}L &= \frac{d}{dt} m_i \dot{x}_i\\
+\frac{d}{dt}\frac{\partial}{\partial \dot{x}_i}L &= \frac{d}{dt} m_i \dot{x}_i\\
 &= m_i \ddot{x}_i \text{.}
 \end{split}
 ```
