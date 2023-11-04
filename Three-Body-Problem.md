@@ -63,16 +63,21 @@ We see that
 &=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} \text{.}
 \end{split}
 ```
-We then take the partial derivative of L with respect to $`\dot{x}_i`$
+We also need to take the partial derivative of L with respect to $`\dot{x}_i`$
 ```math
 \begin{split}
 \frac{\partial}{\partial \dot{x}_i}L &=\frac{\partial}{\partial \dot{x}_i}
 \left(\frac{1}{2} m_i \dot{r}^2_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
 &=\frac{\partial}{\partial \dot{x}_i} \frac{1}{2}m_i {\dot{x}^2}_i= \frac{m_1}{2} 2 \dot{x}_i\\
-&= m_i \dot{x}_i
+&= m_i \dot{x}_i \text{,}
+\end{split}
+```
+Then we take the time derivative of our result above which gives
 
-
-
+```math
+\begin{split}
+\frac{d}{dt}\frac{\partial}{\partial \dot{q}_i}L &= \frac{d}{dt} m_i \dot{x}_i\\
+&= m_i \ddot{x}_i \text{.}
 \end{split}
 ```
 # The Code
