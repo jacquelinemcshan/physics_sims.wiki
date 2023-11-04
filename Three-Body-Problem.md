@@ -8,7 +8,7 @@ Consider three point masses, where the only force acting on these three masses i
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-## Equations of Motion and the Lagrangian
+##  The Lagrangian
 Since we are going to end up with nine equations of motion, we are going to stick to generalized formulas in Cartesian coordinates. Let the distance between two arbitrary masses, $m_i$ and $m_j$, be described by 
 ```math
 \begin{equation}
@@ -41,7 +41,7 @@ L&=T-U\\
 \end{split}
 \end{equation}
 ```
-
+## The Equations of Motion
 To get the equations of motion, we are going to use the second form of the Euler Equation:
 ```math 
 \begin{equation}
