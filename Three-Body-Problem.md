@@ -100,12 +100,15 @@ where $` i \neq k`$.
 
 # The Code
 
+
+### Libraries
 ```
 import numpy as np
 from numpy.linalg import inv
 from scipy.integrate import solve_ivp
 ```
 
+### ODE
 ```
 def 3_body_ODE(t, y):
              xa, rhoxa,ya, rhoya, za, rhoza, xb, rhoxb,yb, rhoyb, zb, rhozb, xc, rhoxc, yc, rhoyc, zc, rhozc =y
@@ -148,6 +151,7 @@ def 3_body_ODE(t, y):
             dxc, drhoxc, dyc, drhoyc, dzc, drhozc)
 ```
 
+### Solver
 ```
  def grav_body_solver(*args):
             y0=[xa_ini,v_xa_ini, ya_ini,v_ya_ini, za_ini, v_za_ini,xb_ini,v_xb_ini, yb_ini,v_yb_ini, zb_ini, v_zb_ini,
