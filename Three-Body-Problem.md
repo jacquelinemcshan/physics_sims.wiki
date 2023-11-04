@@ -83,7 +83,7 @@ Throwing our results into the second form of the Euler Equation, we get
 ```math
 \begin{split}
 Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - m_i \ddot{x}_i &=0 \\
-G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \text{where } i \neq k
+G\sum_j \frac{m_j x_{ij}}{r^3_{ij}} - \ddot{x}_i &=0 \quad \text{where } i \neq k \text{.}
 \end{split}
 ```
 
