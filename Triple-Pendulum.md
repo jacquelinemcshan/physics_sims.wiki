@@ -9,7 +9,7 @@ Consider a pendulum with three point masses, where the strings holding the masse
  alt="Diagram of Triple Pendulum" width="350"/></center>
 </p>
 
-## Equations of Motion and Energy
+## The Coordinate System, Velocity Components, and Equations of Energy
 ### Mass 1 ($`m_1`$)
 
 ### Mass 2 ($`m_2`$)
