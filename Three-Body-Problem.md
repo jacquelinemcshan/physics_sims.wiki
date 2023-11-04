@@ -69,6 +69,8 @@ We then take the partial derivative of L with respect to $`\dot{x}_i`$
 \frac{\partial}{\partial \dot{x}_i}L &=\frac{\partial}{\partial \dot{x}_i}
 \left(\frac{1}{2} m_i \dot{r}^2_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
 &=\frac{\partial}{\partial \dot{x}_i} \frac{1}{2}m_i {\dot{r}^2}_i\\
+&= \frac{m_1}{2} 2 \dot{r}_i
+
 
 
 \end{split}
