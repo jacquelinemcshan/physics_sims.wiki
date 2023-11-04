@@ -1,4 +1,4 @@
-## The Physics
+# The Physics
 Consider three point masses, where the only force acting on these three masses is the gravitational force, and we are not going to take into account collisions (that is a project for a later date).Our goal is to describe the equations of motion for each mass. 
 
 <p align="center">
@@ -60,7 +60,7 @@ We see that
 \left(\frac{1}{2}m_i \dot{r}^2_i+\sum_{j}\frac{Gm_i m_j}{r_{ij}}\right)\\
 & = \frac{\partial}{\partial x_i}\sum_{j}\frac{Gm_i m_j}{r_{ij}}\\
 &=Gm_i\sum_j m_j\frac{x_i-x_j}{r^3_{ij}}\\
-&=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}}
+&=Gm_i\sum_j \frac{m_j x_{ij}}{r^3_{ij}} \text{.}
 \end{split}
 ```
-
+# Code
