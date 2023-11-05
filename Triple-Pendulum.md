@@ -12,6 +12,12 @@ Consider a pendulum with three point masses, where the strings holding the masse
 ## The Coordinate System, Velocity Components, and Equations of Energy
 ### Mass 1 ($`m_1`$)
 
+```math
+\begin{matrix}
+x_1= l_1 \sin \theta_1 & y_1=l_1(1-\cos \theta_1)\\
+\dot{x}_1 = l_1 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1
+\end{matrix}
+```
 ### Mass 2 ($`m_2`$)
 
 ### Mass 3 ($`m_3`$)
