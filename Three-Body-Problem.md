@@ -101,7 +101,7 @@ where $` i \neq k`$.
 
 # The Code
 
-
+Here is the link to the full code of this [simulation](https://github.com/jacquelinemcshan/physics_sims/blob/main/3%20Body%20Gravity/3_body_grav_problem.py).
 ### Libraries
 ```
 import numpy as np
