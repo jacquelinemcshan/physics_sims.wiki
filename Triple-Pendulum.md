@@ -23,7 +23,7 @@ x_1= l_1 \sin \theta_1 & y_1=l_1(1-\cos \theta_1)\\
 ### Mass 3 ($`m_3`$)
 
 # The Code
-
+Here is the link to the full code of this [simulation](https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/tripendulum.py).
 ## Libraries
 
 ```
