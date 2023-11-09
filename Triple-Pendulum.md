@@ -14,13 +14,26 @@ Consider a pendulum with three point masses, where the strings holding the masse
 
 ```math
 \begin{matrix}
-x_1= l_1 \sin \theta_1 & y_1=l_1(1-\cos \theta_1) & T_1=\frac{1}{2} m_1 L_1^2 \dot{\theta}_1 \\
-\dot{x}_1 = l_1 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 & U_1=m_1 g L_1 (1- \cos \theta_1 )\\
+x_1= l_1 \sin \theta_1 & y_1=l_1(1-\cos \theta_1) & T_1=\frac{1}{2} m_1 l_1^2 \dot{\theta}_1 \\
+\dot{x}_1 = l_1 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 & U_1=m_1 g \_1 (1- \cos \theta_1 )\\
 \end{matrix}
 ```
 ### Mass 2 ($`m_2`$)
+```math
+\begin{matrix}
+x_2= l_1 \sin \theta_1 + l_2 \sin \theta_2 & y_2=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) & T_2=\frac{1}{2} m_2( l_1^2 \dot{\theta}_1 + l_2^2 \dot{\theta}_2 +2 l_1 l_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2) \\
+\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 & U_1=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
+\end{matrix}
+```
 
 ### Mass 3 ($`m_3`$)
+```math
+\begin{matrix}
+x_2= l_1 \sin \theta_1 + l_2 \sin \theta_2 & y_2=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) & T_2=\frac{1}{2} m_2( l_1^2 \dot{\theta}_1 + l_2^2 \dot{\theta}_2 +2 l_1 l_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2) \\
+\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 & U_1=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
+\end{matrix}
+```
+```
 
 # The Code
 Here is the link to the full code of this [simulation](https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/tripendulum.py).
