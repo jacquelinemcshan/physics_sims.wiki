@@ -10,6 +10,9 @@ Consider a pendulum with three point masses, where the strings holding the masse
 </p>
 
 ## The Coordinate System, Velocity Components, and Equations of Energy
+
+Since we have three masses, we are going find the position coordinates, velocity components, and equations of energy and just list them out for each mass. Remember $`T`$ represents kinetic energy and $`U`$ represents potential energy. 
+
 ### Mass 1 ($`m_1`$)
 
 ```math
