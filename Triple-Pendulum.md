@@ -29,8 +29,11 @@ x_2= l_1 \sin \theta_1 + l_2 \sin \theta_2 & y_2=l_1(1-\cos \theta_1)+l_2(1-\cos
 ### Mass 3 ($`m_3`$)
 ```math
 \begin{matrix}
-x_3= l_1 \sin \theta_1 + l_2 \sin \theta_2 + l_3 \sin \theta_3 & y_3=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) +l_3(1-\cos \theta_3)& T_3=\frac{1}{2} m_2( l_1^2 \dot{\theta}_1 + l_2^2 \dot{\theta}_2 + l_3^2 \dot{\theta}_3 + 2 l_1 l_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2) + 2 l_1 l_3 \dot{\theta}_1 \dot{\theta}_3 \cos (\theta_1 - \theta_3)+ 2 l_2 l_3 \dot{\theta}_2 \dot{\theta}_3 \cos (\theta_2 - \theta_3)) \\
-\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 & U_3=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
+x_3= l_1 \sin \theta_1 + l_2 \sin \theta_2 + l_3 \sin \theta_3 & y_3=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) +l_3(1-\cos \theta_3)\\
+\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 \\
+T_3=\frac{1}{2} m_2( l_1^2 \dot{\theta}_1 + l_2^2 \dot{\theta}_2 + l_3^2 \dot{\theta}_3 + 2 l_1 l_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2) + 2 l_1 l_3 \dot{\theta}_1 \dot{\theta}_3 \cos (\theta_1 - \theta_3)+ 2 l_2 l_3 \dot{\theta}_2 \dot{\theta}_3 \cos (\theta_2 - \theta_3)) \\
+U_3=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
+
 \end{matrix}
 ```
 ```
