@@ -30,7 +30,7 @@ U_1=m_1 g l_1 (1- \cos \theta_1 )
 ```math
 \begin{matrix}
 x_2= l_1 \sin \theta_1 + l_2 \sin \theta_2 & y_2=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) \\
-\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_2 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 \\
+\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_2 \dot{\theta}_2 & \dot{y}_2 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 \\
 \end{matrix}
 ```
 
@@ -45,7 +45,7 @@ U_2=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )
 ```math
 \begin{matrix}
 x_3= l_1 \sin \theta_1 + l_2 \sin \theta_2 + l_3 \sin \theta_3 & y_3=l_1(1-\cos \theta_1)+l_2(1-\cos \theta_2) +l_3(1-\cos \theta_3)\\
-\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 \\
+\dot{x}_2 = l_1 \cos \theta_1 \dot{\theta}_1 + l_2 \cos \theta_2 \dot{\theta}_2 + l_3 \cos \theta_3 \dot{\theta}_3 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 + l_2 \sin \theta_2 \dot{\theta}_2 + l_3 \sin \theta_3 \dot{\theta}_3 \\
 \end{matrix}
 \\
 ```
