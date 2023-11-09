@@ -15,7 +15,7 @@ Consider a pendulum with three point masses, where the strings holding the masse
 ```math
 \begin{matrix}
 x_1= l_1 \sin \theta_1 & y_1=l_1(1-\cos \theta_1) & T_1=\frac{1}{2} m_1 L_1^2 \dot{\theta}_1 \\
-\dot{x}_1 = l_1 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 & U_1=m_1 g L_1 \(1- \cos \theta_1 \)
+\dot{x}_1 = l_1 \cos \theta_1 \dot{\theta}_1 & \dot{y}_1 =l_1 \sin \theta_1 \dot{\theta}_1 & U_1=m_1 g L_1 (1- \cos \theta_1 )\\
 \end{matrix}
 ```
 ### Mass 2 ($`m_2`$)
