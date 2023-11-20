@@ -69,10 +69,42 @@ L= \frac{M_1 L_1^2 \dot{\theta}_1^2}{2} + M_2 \left ( \frac{L_2^2 \dot{\theta}_2
 ## The Equations of Motion
 
 ### Mass 1 ($`m_1`$)
+```math
+
+\frac{\partial L_1}{\partial \theta_1} = -M_3 L_1 L_2 \dot{\theta}_1 \dot{\theta}_2 \sin (\theta_1 - \theta_2) - m_3 L_1 L_3 \dot{\theta}_1 \dot{\theta}_3 \sin (\theta_1 - \theta_3) - M_1 g L_1 \sin \theta_1 \\
+
+\frac{\partial L_1}{ \partial \dot{\theta}_1} =
+
+\frac{d}{dt}\frac{\partial L_1}{\partial \dot{\theta}_1} =
+
+\frac{\partial L_1}{ \partial \theta_1} - \frac{d}{dt}\frac{\partial L_1}{\partial \dot{\theta}_1} =
+
+```
 
 ### Mass 2 ($`m_2`$)
 
+```math
+\frac{\partial L_2}{\partial \theta_2} =
+
+\frac{\partial L_2}{ \partial \dot{\theta}_2} =
+
+\frac{d}{dt}\frac{\partial L_2}{\partial \dot{\theta}_2} =
+
+\frac{\partial L_2}{ \partial \theta_2} - \frac{d}{dt}\frac{\partial L_2}{\partial \dot{\theta}_2} =
+
+```
+
 ### Mass 3 ($`m_3`$)
+```math
+\frac{\partial L_3}{\partial \theta_3} =
+
+\frac{\partial L_3}{ \partial \dot{\theta}_3} =
+
+\frac{d}{dt}\frac{\partial L_3}{\partial \dot{\theta}_3} =
+
+\frac{\partial L_3}{ \partial \theta_3} - \frac{d}{dt}\frac{\partial L_3}{\partial \dot{\theta}_3} =
+
+```
 
 # The Code
 Here is the link to the full code of this [simulation](https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/tripendulum.py).
