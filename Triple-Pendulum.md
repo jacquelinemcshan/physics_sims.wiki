@@ -62,6 +62,10 @@ U_3=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
 
 Let $`M_1 = m_1 +m_2 + m_3`$, $`M_2 = m_1 + m_2`$, and $`l=l_1+l_2+l_3`$
 
+```math
+L= \frac{M_1 L_1^2 \dot{\theta}_1^2}{2}
+```
+
 ## The Equations of Motion
 
 # The Code
