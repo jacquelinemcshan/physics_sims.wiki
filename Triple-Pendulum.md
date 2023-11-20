@@ -71,11 +71,23 @@ L= \frac{M_1 L_1^2 \dot{\theta}_1^2}{2} + M_2 \left ( \frac{L_2^2 \dot{\theta}_2
 ### Mass 1 ($`m_1`$)
 ```math
 
-\frac{\partial L_1}{\partial \theta_1} = -M_3 L_1 L_2 \dot{\theta}_1 \dot{\theta}_2 \sin (\theta_1 - \theta_2) - m_3 L_1 L_3 \dot{\theta}_1 \dot{\theta}_3 \sin (\theta_1 - \theta_3) - M_1 g L_1 \sin \theta_1 \\
+\frac{\partial L_1}{\partial \theta_1} = -M_1 L_1 L_2 \dot{\theta}_1 \dot{\theta}_2 \sin (\theta_1 - \theta_2) - m_3 L_1 L_3 \dot{\theta}_1 \dot{\theta}_3 \sin (\theta_1 - \theta_3) - M_1 g L_1 \sin \theta_1
 
-\frac{\partial L_1}{ \partial \dot{\theta}_1} =
+```
+```math
 
-\frac{d}{dt}\frac{\partial L_1}{\partial \dot{\theta}_1} =
+\frac{\partial L_1}{ \partial \dot{\theta}_1} = M_1 L_1^2 \dot{\theta}_1 + M_2 L_1 L_2 \dot{\theta}_2 \cos(\theta_1 - \theta_2) + m_3 L_1 L_3 \dot{\theta}_3 \cos (\theta_1 - \theta_3)  -M_1 L_1 L_2 \dot{\theta}_2 \sin (\theta_1 - \theta_2)(\dot{\theta}_1-\dot{\theta}_2)- m_3 L_1 L_3 \dot{\theta}_3 \sin (\theta_1 - \theta_3) (\dot{\theta}_1-\dot{\theta}_3)
+
+```
+
+```math
+
+\frac{d}{dt}\frac{\partial L_1}{\partial \dot{\theta}_1} = M_1 L_1^2 \ddot{\theta}_1 + M_2 L_1 L_2 \ddot{\theta}_2 \cos(\theta_1 - \theta_2) + m_3 L_1 L_3 \ddot{\theta}_3 \cos (\theta_1 - \theta_3)
+
+
+```
+
+```math
 
 \frac{\partial L_1}{ \partial \theta_1} - \frac{d}{dt}\frac{\partial L_1}{\partial \dot{\theta}_1} =
 
