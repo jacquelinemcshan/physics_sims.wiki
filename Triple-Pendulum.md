@@ -63,10 +63,16 @@ U_3=m_2 g (l_1- l_1 \cos \theta_1 + l_2 - l_2 \cos \theta_2 )\\
 Let $`M_1 = m_1 +m_2 + m_3`$, $`M_2 = m_1 + m_2`$, and $`l=l_1+l_2+l_3`$
 
 ```math
-L= \frac{M_1 L_1^2 \dot{\theta}_1^2}{2} + M_2 \left ( \frac{L_2^2 \dot{\theta}_2^2}{2} + L_1 L_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2 ) \right ) + \frac{m_3 L_3^2 \dot{\theta}_3^2}{2} + m_3 L_1 L_3 \dot{\theta}_1 \dot{\theta}_3 \cos (\theta_1 - \theta_3) + m_3 L_2 L_3 \dot{\theta}_2 \dot{\theta}_3 \cos (\theta_2 - \theta_3 ) - M_1 g L_1 (1-\cos ( \theta_1)) - M_2 g L_2 (1-\cos ( \theta_2)) -  m_3 g L_3 (1-\cos ( \theta_3))
+L= \frac{M_1 L_1^2 \dot{\theta}_1^2}{2} + M_2 \left ( \frac{L_2^2 \dot{\theta}_2^2}{2} + L_1 L_2 \dot{\theta}_1 \dot{\theta}_2 \cos (\theta_1 - \theta_2 ) \right ) + \frac{m_3 L_3^2 \dot{\theta}_3^2}{2} + m_3 L_1 L_3 \dot{\theta}_1 \dot{\theta}_3 \cos (\theta_1 - \theta_3) + m_3 L_2 L_3 \dot{\theta}_2 \dot{\theta}_3 \cos (\theta_2 - \theta_3 ) - M_1 g L_1 (1-\cos \theta_1) - M_2 g L_2 (1-\cos \theta_2) -  m_3 g L_3 (1-\cos  \theta_3)
 ```
 
 ## The Equations of Motion
+
+### Mass 1 ($`m_1`$)
+
+### Mass 2 ($`m_2`$)
+
+### Mass 3 ($`m_3`$)
 
 # The Code
 Here is the link to the full code of this [simulation](https://github.com/jacquelinemcshan/physics_sims/blob/main/Triple%20Pendulum/tripendulum.py).
